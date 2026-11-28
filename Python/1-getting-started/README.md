@@ -5,7 +5,7 @@
 Python is a popular, easy-to-read programming language used in:
 - Web development
 - Data science and AI
-- Automation and scripting
+- Automation and scrxipting
 - Game development
 
 Python code reads almost like plain English, which makes it a great first language.

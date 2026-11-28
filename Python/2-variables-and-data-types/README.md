@@ -85,7 +85,8 @@ f-strings let you embed variables directly inside a string — just put `f` befo
 ```python
 city = "Bangalore"
 temp = 28.5
-print(f"The temperature in {city} today is {temp}°C.")
+print(f"The temperature in {city} today is {temp}°C.") #with f-string
+
 ```
 
 ### Expected Output
