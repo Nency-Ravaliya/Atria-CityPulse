@@ -117,7 +117,7 @@ SET pm2_5 = 52.8
 WHERE area = 'Whitefield' AND read_date = '2026-12-02';
 ```
 
-> **Danger:** `UPDATE my_readings SET pm2_5 = 0;` with **no `WHERE`** changes **every** row. Always write the `WHERE` first.
+> **Be careful:** `UPDATE my_readings SET pm2_5 = 0;` with **no `WHERE`** changes **every** row. Always write the `WHERE` first.
 
 ## Step 5: DELETE rows
 
@@ -150,7 +150,7 @@ INSERT INTO readings (station_id, reading_date, pm2_5) VALUES ('BLR99', '2026-12
 
 > In the `sqlite3` tool, foreign keys are checked only after `PRAGMA foreign_keys = ON;`. Run it at the start of every session.
 
-This is exactly why databases beat CSV files: a CSV would happily accept all four bad rows.
+A CSV file would have accepted all four of these bad rows. The database stopped them.
 
 ## Step 7: ALTER and DROP
 

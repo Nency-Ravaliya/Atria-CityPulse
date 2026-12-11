@@ -1,6 +1,6 @@
 # 4 - Window Functions
 
-> **Analogy:** `GROUP BY` is like a class report card that only shows the **class average**: you lose each student's line. A **window function** is like the mark sheet where every student keeps their own line **and** you add a column "rank in class" or "class average" next to each name.
+Think about exam results. `GROUP BY` is like being told only the class average: you can't see anyone's marks any more. A window function is the full mark sheet: every student's marks are still there, with their rank or the class average written next to them.
 
 Needs SQLite **3.25 or newer** (`sqlite3 --version`).
 
@@ -63,7 +63,7 @@ Two days tie at 158. Think of a race:
 | `RANK` | Ties share a rank, then **skips** | 1, 2, 2, **4** |
 | `DENSE_RANK` | Ties share a rank, **no skip** | 1, 2, 2, **3** |
 
-### Top N per group (very common interview question)
+### Top N per group (asked a lot in interviews)
 
 "Worst 2 days for **each** station." We number rows inside each station, then keep numbers 1 and 2. Window functions cannot go in `WHERE` directly, so we wrap the query in a **CTE** (`WITH ... AS`), which is a named temporary result:
 
@@ -131,7 +131,7 @@ WHERE station_id = 'BLR02';
 | 2026-12-09 | NULL | 55.5 |
 | 2026-12-10 | 54.1 | 55.3 |
 
-Things to notice:
+A few things to note:
 
 1. The first 6 days average **fewer than 7** values (day 1 averages only itself). Real dashboards often hide these.
 2. On 9 Dec the sensor was offline, but the moving average still has a value, because `AVG` skips NULLs.

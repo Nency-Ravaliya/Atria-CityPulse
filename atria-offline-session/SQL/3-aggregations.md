@@ -1,6 +1,6 @@
 # 3 - Aggregations: GROUP BY and HAVING
 
-> **Analogy:** Your monthly UPI history has 200 payments. You don't read all 200. You ask "how much did I spend **per category**?" (food, travel, recharge). That is `GROUP BY` + `SUM`.
+Open your UPI history for the month: maybe 200 payments. You don't go through every one. You just want to know how much went on food, travel and recharges. That is `GROUP BY` with `SUM`.
 
 ---
 
@@ -46,9 +46,9 @@ GROUP BY station_id;
 | BLR03 | 14 | 34.5 | 43.8 |
 | BLR04 | 14 | 48.0 | 58.7 |
 
-**How it works (draw this):** SQL makes 4 buckets, one per station, drops each station's 14 rows into its bucket, then runs `AVG` inside each bucket.
+**What happens here:** SQL makes 4 buckets, one per station, drops each station's 14 rows into its bucket, then runs `AVG` inside each bucket.
 
-> **Golden rule:** every column in `SELECT` must be either **in the `GROUP BY`** or **inside an aggregate function**. (SQLite does not always stop you, but other databases will, and the answer can be wrong.)
+> **Remember:** every column in `SELECT` must be either **in the `GROUP BY`** or **inside an aggregate function**. (SQLite does not always stop you, but other databases will, and the answer can be wrong.)
 
 ### GROUP BY with JOIN
 
@@ -97,7 +97,7 @@ HAVING AVG(pm2_5) > 50;
 
 Order of running: `FROM` → `WHERE` → `GROUP BY` → `HAVING` → `SELECT` → `ORDER BY` → `LIMIT`.
 
-## Bonus: grouping by day of week
+## Extra: grouping by day of week
 
 `strftime('%w', date)` gives the weekday as text: `'0'` = Sunday ... `'6'` = Saturday.
 
@@ -110,7 +110,7 @@ GROUP BY station_id, day_type
 ORDER BY station_id, day_type;
 ```
 
-Discuss: which station changes the most at the weekend, and why? (Hint: look at `area_type`.)
+Question: which station changes the most at the weekend, and why? (Hint: look at `area_type`.)
 
 ---
 

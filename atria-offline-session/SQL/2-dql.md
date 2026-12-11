@@ -1,6 +1,6 @@
 # 2 - DQL: Asking Questions with SELECT
 
-> **Analogy:** `SELECT` is like using filters in a shopping app. You pick **what to show** (columns), **which items** (filter with `WHERE`), **sort** by price (`ORDER BY`), and **show top 5** (`LIMIT`).
+Think of the filters in a shopping app. You choose what details to see (columns), which products to show (`WHERE`), sort by price (`ORDER BY`) and look at only the top 5 (`LIMIT`). `SELECT` works the same way.
 
 ---
 
