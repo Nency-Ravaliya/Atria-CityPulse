@@ -43,6 +43,28 @@ def show(cur):
     print(f"({len(rows)} rows)")
 
 
+def dot_command(con, cmd):
+    """Support the sqlite3 dot-commands used in the lessons."""
+    parts = cmd.split()
+    if parts[0] == ".tables":
+        names = [r[0] for r in con.execute(
+            "SELECT name FROM sqlite_master WHERE type = 'table' "
+            "AND name NOT LIKE 'sqlite_%' ORDER BY name")]
+        print("  ".join(names))
+    elif parts[0] == ".schema":
+        sql = "SELECT sql FROM sqlite_master WHERE sql IS NOT NULL"
+        args = ()
+        if len(parts) > 1:
+            sql += " AND tbl_name = ?"
+            args = (parts[1],)
+        for (ddl,) in con.execute(sql, args):
+            print(ddl + ";")
+    elif parts[0] in (".headers", ".mode"):
+        print("(not needed here: results always show headers in columns)")
+    else:
+        print("Supported here: .tables  .schema [table]  .quit")
+
+
 def main():
     if "--reset" in sys.argv or not os.path.exists(DB):
         build()
@@ -55,8 +77,12 @@ def main():
             line = input("sql> " if not buf else "...> ")
         except EOFError:
             break
-        if line.strip() in (".quit", ".exit"):
-            break
+        cmd = line.strip()
+        if not buf and cmd.startswith("."):
+            if cmd in (".quit", ".exit"):
+                break
+            dot_command(con, cmd)
+            continue
         buf += line + "\n"
         if sqlite3.complete_statement(buf):
             try:
