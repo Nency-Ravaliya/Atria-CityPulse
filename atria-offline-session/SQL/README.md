@@ -1,27 +1,22 @@
-# SQL with CityPulse: Atria Offline Session
+# SQL with CityPulse
 
-**Audience:** Atria University, Year 2
-**Format:** Offline, hands-on. Saturday, 11:00 AM to 3:20 PM (after the Data Engineering capstone presentations)
-**Database:** SQLite (one file, no server, nothing to configure)
-
-In the capstone you **fetched** Bengaluru air-quality data from Open-Meteo and **saved** it. Today we learn to **ask questions** of that data with SQL:
+In the capstone you **fetched** Bengaluru air-quality data from Open-Meteo and **saved** it. Now we learn to **ask questions** of that data with SQL:
 
 > "Which area had the worst air last week?" "Is the air getting worse day by day?" "What is the 7-day trend?"
 
-## Today's topics
+## Topics
 
-| Time | File | What you will learn |
-| --- | --- | --- |
-| 11:00–12:00 | [1-sql-basics.md](1-sql-basics.md) | Database, table, row, column, SQL command types, `CREATE`, `INSERT`, `UPDATE`, `DELETE`, constraints |
-| 12:00–1:00 | [2-dql.md](2-dql.md) | `SELECT`, `WHERE`, `AND`/`OR`, `BETWEEN`, `IN`, `LIKE`, `IS NULL`, `ORDER BY`, `LIMIT`, `DISTINCT`, `CASE`, `JOIN` |
-| 1:00–1:45 | Lunch | |
-| 1:45–2:45 | [3-aggregations.md](3-aggregations.md) | `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `GROUP BY`, `HAVING` |
-| 2:45–3:20 | [4-window-functions.md](4-window-functions.md) | `OVER`, `PARTITION BY`, `ROW_NUMBER`, `RANK`, `DENSE_RANK`, `LAG`, 7-day moving average |
-| 3:20–3:30 | [homework.md](homework.md) | Homework |
+| File | What you will learn |
+| --- | --- |
+| [1-sql-basics.md](1-sql-basics.md) | Database, table, row, column, SQL command types, `CREATE`, `INSERT`, `UPDATE`, `DELETE`, constraints |
+| [2-dql.md](2-dql.md) | `SELECT`, `WHERE`, `AND`/`OR`, `BETWEEN`, `IN`, `LIKE`, `IS NULL`, `ORDER BY`, `LIMIT`, `DISTINCT`, `CASE`, `JOIN` |
+| [3-aggregations.md](3-aggregations.md) | `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `GROUP BY`, `HAVING` |
+| [4-window-functions.md](4-window-functions.md) | `OVER`, `PARTITION BY`, `ROW_NUMBER`, `RANK`, `DENSE_RANK`, `LAG`, 7-day moving average |
+| [homework.md](homework.md) | Homework |
 
 ---
 
-## Setup (do this first, 5 minutes)
+## Setup
 
 ### Option A: `sqlite3` in WSL Ubuntu (recommended)
 

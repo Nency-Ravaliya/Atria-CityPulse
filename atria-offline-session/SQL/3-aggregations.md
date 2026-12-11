@@ -1,7 +1,5 @@
 # 3 - Aggregations: GROUP BY and HAVING
 
-**Time:** 1:45–2:45 · **Goal:** turn 56 rows into a few useful numbers: totals, averages, worst and best.
-
 > **Analogy:** Your monthly UPI history has 200 payments. You don't read all 200. You ask "how much did I spend **per category**?" (food, travel, recharge). That is `GROUP BY` + `SUM`.
 
 ---

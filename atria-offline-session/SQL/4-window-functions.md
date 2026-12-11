@@ -1,7 +1,5 @@
 # 4 - Window Functions
 
-**Time:** 2:45–3:20 · **Goal:** calculate rankings, "compared to yesterday", and 7-day trends **without losing any rows**.
-
 > **Analogy:** `GROUP BY` is like a class report card that only shows the **class average**: you lose each student's line. A **window function** is like the mark sheet where every student keeps their own line **and** you add a column "rank in class" or "class average" next to each name.
 
 Needs SQLite **3.25 or newer** (`sqlite3 --version`).

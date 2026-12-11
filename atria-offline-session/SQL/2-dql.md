@@ -1,7 +1,5 @@
 # 2 - DQL: Asking Questions with SELECT
 
-**Time:** 12:00–1:00 · **Goal:** read exactly the rows and columns you need, in the order you need.
-
 > **Analogy:** `SELECT` is like using filters in a shopping app. You pick **what to show** (columns), **which items** (filter with `WHERE`), **sort** by price (`ORDER BY`), and **show top 5** (`LIMIT`).
 
 ---

@@ -1,7 +1,5 @@
 # 1 - SQL Basics
 
-**Time:** 11:00–12:00 · **Goal:** understand what a database is, then create a table and add, change and remove rows.
-
 ---
 
 ## What is a database?
@@ -47,7 +45,7 @@ SELECT station_name FROM stations WHERE zone = 'South';
 | **DCL** | Data Control Language | `GRANT`, `REVOKE` | Who is allowed to see the register |
 | **TCL** | Transaction Control Language | `COMMIT`, `ROLLBACK` | "Save" or "undo" a group of changes |
 
-Today we use DDL, DML and (mostly) DQL. SQLite has no users, so DCL does not apply here.
+These notes use DDL, DML and (mostly) DQL. SQLite has no users, so DCL does not apply here.
 
 ## SQLite data types
 
