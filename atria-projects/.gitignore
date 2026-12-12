@@ -1,0 +1,6 @@
+.DS_Store
+*/.DS_Store
+*/scale_check/
+__pycache__/
+.venv/
+*.pyc
